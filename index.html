@@ -1,474 +1,142 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Gizachew Hub — Universal Digital Platform</title>
-  <meta name="description" content="The ultimate digital hub for apps, websites, files, videos, books, marketplace, chat and more. Built by Gizachew." />
-  <script src="https://cdn.tailwindcss.com"></script>
-  <script>
-    tailwind.config = {
-      darkMode: 'class',
-      theme: {
-        extend: {
-          fontFamily: {
-            sans: ['Inter', 'system-ui', 'sans-serif'],
-            display: ['Space Grotesk', 'Inter', 'sans-serif'],
-          },
-          colors: {
-            brand: {
-              50: '#f0fdf4',
-              100: '#dcfce7',
-              400: '#4ade80',
-              500: '#22c55e',
-              600: '#16a34a',
-              700: '#15803d',
-              900: '#14532d',
-            },
-            tg: {
-              blue: '#3390ec',
-              'blue-dark': '#2a7fd4',
-              bubble: '#effdde',
-              'bubble-dark': '#2b5278',
-            }
-          }
-        }
-      }
-    }
-  </script>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="styles.css">
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width,initial-scale=1.0"/>
+<title>Gizachew Hub — Universal Digital Platform</title>
+<script src="https://cdn.tailwindcss.com"></script>
+<script>tailwind.config={darkMode:'class',theme:{extend:{fontFamily:{sans:['Inter','system-ui','sans-serif'],display:['Space Grotesk','Inter','sans-serif']},colors:{brand:{50:'#f0fdf4',100:'#dcfce7',400:'#4ade80',500:'#22c55e',600:'#16a34a',700:'#15803d',900:'#14532d'},tg:{blue:'#3390ec','blue-dark':'#2a7fd4'}}}}}</script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
 </head>
 <body class="bg-slate-50 text-slate-900 dark:bg-slate-950 dark:text-slate-100 transition-colors duration-300">
+<nav class="fixed top-0 inset-x-0 z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl border-b border-slate-200/60 dark:border-slate-800/60">
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8"><div class="flex items-center justify-between h-16">
+<a href="#" class="flex items-center gap-2 font-display font-bold text-xl"><span class="w-8 h-8 rounded-lg bg-gradient-to-br from-brand-500 to-emerald-600 flex items-center justify-center text-white text-sm">G</span>Gizachew <span class="text-brand-600 dark:text-brand-400">Hub</span></a>
+<div class="hidden md:flex items-center gap-7 text-sm font-medium">
+<a href="#vision" class="hover:text-brand-600 transition">Vision</a><a href="#categories" class="hover:text-brand-600 transition">Categories</a><a href="#projects" class="hover:text-brand-600 transition">Projects</a><a href="#chat" class="hover:text-brand-600 transition">Chat</a><a href="#library" class="hover:text-brand-600 transition">Library</a><a href="#market" class="hover:text-brand-600 transition">Market</a><a href="#upload" class="hover:text-brand-600 transition">Upload</a>
+</div>
+<div class="flex items-center gap-2">
+<button id="openChatBtn" class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-lg bg-tg-blue hover:bg-tg-blue-dark text-white text-sm font-medium">Chat</button>
+<button id="themeToggle" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><span class="text-lg">🌙</span></button>
+<button id="menuToggle" class="md:hidden p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800"><svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg></button>
+</div></div></div>
+<div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950"><div class="px-4 py-4 space-y-3 text-sm font-medium"><a href="#vision" class="block py-2">Vision</a><a href="#categories" class="block py-2">Categories</a><a href="#projects" class="block py-2">Projects</a><a href="#chat" class="block py-2">Chat</a><a href="#library" class="block py-2">Library</a><a href="#market" class="block py-2">Market</a><a href="#upload" class="block py-2">Upload</a></div></div>
+</nav>
 
-  <!-- Navbar -->
-  <nav class="fixed top-0 inset-x-0 z-50 bg-white/80 dark:bg-slate-950/80 backdrop-blur-xl border-b border-slate-200/60 dark:border-slate-800/60">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="flex items-center justify-between h-16">
-        <a href="#" class="flex items-center gap-2 font-display font-bold text-xl tracking-tight">
-          <span class="w-8 h-8 rounded-lg bg-gradient-to-br from-brand-500 to-emerald-600 flex items-center justify-center text-white text-sm">G</span>
-          <span>Gizachew <span class="text-brand-600 dark:text-brand-400">Hub</span></span>
-        </a>
+<header class="relative pt-28 pb-20 sm:pt-36 sm:pb-28 overflow-hidden">
+<div class="absolute inset-0 bg-gradient-to-br from-brand-50 via-white to-emerald-50 dark:from-slate-950 dark:via-slate-900 dark:to-emerald-950/30"></div>
+<div class="relative max-w-7xl mx-auto px-4 text-center">
+<div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-100 dark:bg-brand-900/40 text-brand-700 dark:text-brand-300 text-sm font-medium mb-6"><span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>Universal Hub + Full Telegram Chat</div>
+<h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight max-w-4xl mx-auto">Everything digital.<br><span class="bg-gradient-to-r from-brand-600 to-emerald-500 bg-clip-text text-transparent">One place.</span></h1>
+<p class="mt-6 text-lg sm:text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">Apps • Websites • Files • Videos • Books • Market • <strong>Chat with full Telegram file support</strong></p>
+<div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
+<a href="#chat" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-tg-blue hover:bg-tg-blue-dark text-white font-semibold shadow-lg">Open Chat</a>
+<a href="#categories" class="w-full sm:w-auto px-8 py-3.5 rounded-xl border border-slate-300 dark:border-slate-700 font-semibold">Explore</a>
+</div></div></header>
 
-        <div class="hidden md:flex items-center gap-7 text-sm font-medium">
-          <a href="#vision" class="hover:text-brand-600 dark:hover:text-brand-400 transition">Vision</a>
-          <a href="#categories" class="hover:text-brand-600 dark:hover:text-brand-400 transition">Categories</a>
-          <a href="#projects" class="hover:text-brand-600 dark:hover:text-brand-400 transition">Projects</a>
-          <a href="#chat" class="hover:text-brand-600 dark:hover:text-brand-400 transition">Chat</a>
-          <a href="#library" class="hover:text-brand-600 dark:hover:text-brand-400 transition">Library</a>
-          <a href="#market" class="hover:text-brand-600 dark:hover:text-brand-400 transition">Market</a>
-          <a href="#upload" class="hover:text-brand-600 dark:hover:text-brand-400 transition">Upload</a>
-        </div>
+<section id="vision" class="py-20"><div class="max-w-7xl mx-auto px-4 text-center mb-16"><h2 class="font-display text-3xl sm:text-4xl font-bold">The Vision</h2><p class="mt-4 text-lg text-slate-600 dark:text-slate-400">Host, discover, share and talk — with Telegram-level file & communication support.</p></div>
+<div class="max-w-7xl mx-auto px-4 grid md:grid-cols-4 gap-6">
+<div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"><div class="text-2xl mb-3">📦</div><h3 class="font-semibold">Host Everything</h3></div>
+<div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"><div class="text-2xl mb-3">🏷️</div><h3 class="font-semibold">Grouped by Type</h3></div>
+<div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"><div class="text-2xl mb-3">💬</div><h3 class="font-semibold">Full Telegram Chat</h3><p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Photos, videos, docs, voice, stickers, location, contacts, polls</p></div>
+<div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"><div class="text-2xl mb-3">🌍</div><h3 class="font-semibold">Open Contribution</h3></div>
+</div></section>
 
-        <div class="flex items-center gap-2">
-          <button id="openChatBtn" class="hidden sm:flex items-center gap-2 px-3 py-1.5 rounded-lg bg-tg-blue hover:bg-tg-blue-dark text-white text-sm font-medium transition">
-            <svg class="w-4 h-4" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
-            Chat
-          </button>
-          <button id="themeToggle" class="p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800 transition" aria-label="Toggle theme">
-            <span class="text-lg">🌙</span>
-          </button>
-          <button id="menuToggle" class="md:hidden p-2 rounded-lg hover:bg-slate-100 dark:hover:bg-slate-800">
-            <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"/></svg>
-          </button>
-        </div>
-      </div>
-    </div>
+<section id="categories" class="py-20 bg-slate-100/70 dark:bg-slate-900/50"><div class="max-w-7xl mx-auto px-4"><div class="text-center mb-14"><h2 class="font-display text-3xl sm:text-4xl font-bold">Categories</h2></div>
+<div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
+<div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border"><div class="text-3xl mb-4">📱</div><h3 class="font-semibold text-lg">Apps</h3></div>
+<div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border"><div class="text-3xl mb-4">🌐</div><h3 class="font-semibold text-lg">Websites</h3></div>
+<div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border"><div class="text-3xl mb-4">📁</div><h3 class="font-semibold text-lg">Files</h3></div>
+<div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border"><div class="text-3xl mb-4">🎬</div><h3 class="font-semibold text-lg">Videos</h3></div>
+<div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border"><div class="text-3xl mb-4">📚</div><h3 class="font-semibold text-lg">Library</h3></div>
+<div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border"><div class="text-3xl mb-4">💬</div><h3 class="font-semibold text-lg">Chat (Full Telegram)</h3></div>
+</div></div></section>
 
-    <div id="mobileMenu" class="hidden md:hidden border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-950">
-      <div class="px-4 py-4 space-y-3 text-sm font-medium">
-        <a href="#vision" class="block py-2">Vision</a>
-        <a href="#categories" class="block py-2">Categories</a>
-        <a href="#projects" class="block py-2">Projects</a>
-        <a href="#chat" class="block py-2">Chat</a>
-        <a href="#library" class="block py-2">Library</a>
-        <a href="#market" class="block py-2">Market</a>
-        <a href="#upload" class="block py-2">Upload</a>
-      </div>
-    </div>
-  </nav>
+<section id="projects" class="py-20"><div class="max-w-7xl mx-auto px-4"><div class="text-center mb-14"><h2 class="font-display text-3xl sm:text-4xl font-bold">Featured Projects</h2></div>
+<div class="grid md:grid-cols-2 gap-8">
+<a href="https://github.com/GizachewL/mind-summit" target="_blank" class="block p-8 rounded-2xl bg-white dark:bg-slate-900 border hover:border-brand-500/60 transition"><span class="inline-block px-3 py-1 rounded-full text-xs font-medium bg-brand-100 text-brand-700 mb-3">App</span><h3 class="font-display text-2xl font-semibold">Mind Summit</h3><p class="mt-3 text-slate-600 dark:text-slate-400">Bilingual brain-challenge game.</p></a>
+<a href="https://github.com/GizachewL/gebeta" target="_blank" class="block p-8 rounded-2xl bg-white dark:bg-slate-900 border hover:border-brand-500/60 transition"><span class="inline-block px-3 py-1 rounded-full text-xs font-medium bg-amber-100 text-amber-800 mb-3">Game</span><h3 class="font-display text-2xl font-semibold">Gebeta (ገበጣ)</h3><p class="mt-3 text-slate-600 dark:text-slate-400">Traditional Ethiopian strategy game.</p></a>
+</div></div></section>
 
-  <!-- Hero -->
-  <header class="relative pt-28 pb-20 sm:pt-36 sm:pb-28 overflow-hidden">
-    <div class="absolute inset-0 bg-gradient-to-br from-brand-50 via-white to-emerald-50 dark:from-slate-950 dark:via-slate-900 dark:to-emerald-950/30"></div>
-    <div class="absolute top-20 right-10 w-72 h-72 bg-brand-400/20 rounded-full blur-3xl animate-float"></div>
-    <div class="absolute bottom-10 left-10 w-96 h-96 bg-emerald-400/10 rounded-full blur-3xl"></div>
+<section id="chat" class="py-16 sm:py-24 bg-slate-100/70 dark:bg-slate-900/50">
+<div class="max-w-6xl mx-auto px-4">
+<div class="text-center mb-10">
+<h2 class="font-display text-3xl sm:text-4xl font-bold">Chat — Full Telegram Support</h2>
+<p class="mt-3 text-slate-600 dark:text-slate-400">Photos • Videos • Documents • Voice • Stickers • Location • Contacts • Polls<br>Click the 📎 paperclip to send any of them.</p>
+</div>
 
-    <div class="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <div class="inline-flex items-center gap-2 px-4 py-1.5 rounded-full bg-brand-100 dark:bg-brand-900/40 text-brand-700 dark:text-brand-300 text-sm font-medium mb-6">
-        <span class="w-2 h-2 rounded-full bg-brand-500 animate-pulse"></span>
-        The Universal Digital Hub + Chat
-      </div>
+<div class="bg-white dark:bg-slate-900 rounded-2xl border shadow-xl overflow-hidden flex flex-col md:flex-row h-[640px] max-h-[85vh]">
+<div class="w-full md:w-80 border-r border-slate-200 dark:border-slate-800 flex flex-col bg-slate-50 dark:bg-slate-950">
+<div class="p-4 border-b flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-gradient-to-br from-brand-500 to-emerald-600 flex items-center justify-center text-white font-bold">G</div>
+<div class="flex-1"><div class="font-semibold text-sm">Gizachew Hub</div><div class="text-xs text-slate-500">online</div></div>
+</div>
+<div class="flex-1 overflow-y-auto">
+<div class="chat-conv active flex items-center gap-3 px-4 py-3 cursor-pointer" data-chat="hub"><div class="w-12 h-12 rounded-full bg-tg-blue flex items-center justify-center text-white font-bold text-lg">H</div><div class="flex-1 min-w-0"><div class="flex justify-between"><span class="font-medium text-sm">Hub Community</span><span class="text-xs text-slate-500">14:32</span></div><div class="text-xs text-slate-500 truncate">Full file support ready</div></div></div>
+<div class="chat-conv flex items-center gap-3 px-4 py-3 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800/50" data-chat="support"><div class="w-12 h-12 rounded-full bg-emerald-500 flex items-center justify-center text-white font-bold text-lg">S</div><div class="flex-1 min-w-0"><div class="flex justify-between"><span class="font-medium text-sm">Support</span><span class="text-xs text-slate-500">Yesterday</span></div><div class="text-xs text-slate-500 truncate">How can we help?</div></div></div>
+<div class="chat-conv flex items-center gap-3 px-4 py-3 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800/50" data-chat="mind"><div class="w-12 h-12 rounded-full bg-violet-500 flex items-center justify-center text-white font-bold text-lg">M</div><div class="flex-1 min-w-0"><div class="flex justify-between"><span class="font-medium text-sm">Mind Summit</span><span class="text-xs text-slate-500">Mon</span></div><div class="text-xs text-slate-500 truncate">New daily climb 🔥</div></div></div>
+<div class="chat-conv flex items-center gap-3 px-4 py-3 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800/50" data-chat="gebeta"><div class="w-12 h-12 rounded-full bg-amber-500 flex items-center justify-center text-white font-bold text-lg">ገ</div><div class="flex-1 min-w-0"><div class="flex justify-between"><span class="font-medium text-sm">Gebeta</span><span class="text-xs text-slate-500">Sun</span></div><div class="text-xs text-slate-500 truncate">Who wants a rematch?</div></div></div>
+</div></div>
 
-      <h1 class="font-display text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold tracking-tight max-w-4xl mx-auto leading-tight">
-        Everything digital.<br>
-        <span class="bg-gradient-to-r from-brand-600 to-emerald-500 bg-clip-text text-transparent">One place.</span>
-      </h1>
+<div class="flex-1 flex flex-col min-w-0">
+<div class="px-4 py-3 border-b flex items-center gap-3">
+<div class="w-10 h-10 rounded-full bg-tg-blue flex items-center justify-center text-white font-bold">H</div>
+<div class="flex-1"><div class="font-semibold text-sm" id="chatTitle">Hub Community</div><div class="text-xs text-slate-500" id="chatStatus">1 248 members, 42 online</div></div>
+</div>
+<div id="messagesArea" class="flex-1 overflow-y-auto p-4 space-y-1 bg-[#e6ebee] dark:bg-slate-950"></div>
 
-      <p class="mt-6 text-lg sm:text-xl text-slate-600 dark:text-slate-400 max-w-2xl mx-auto leading-relaxed">
-        Apps • Websites • Files • Videos • Books • Marketplace • <strong>Chat</strong><br>
-        Anyone can upload. Everything grouped by type. Real-time conversation exactly like Telegram.
-      </p>
+<div class="chat-input-area relative border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900">
+<div id="attachMenu" class="attach-menu hidden">
+<div class="attach-item" data-attach="photo"><div class="attach-icon" style="background:#e91e63">🖼️</div><span>Photo</span></div>
+<div class="attach-item" data-attach="video"><div class="attach-icon" style="background:#9c27b0">🎬</div><span>Video</span></div>
+<div class="attach-item" data-attach="document"><div class="attach-icon" style="background:#2196f3">📄</div><span>Document / File</span></div>
+<div class="attach-item" data-attach="voice"><div class="attach-icon" style="background:#4caf50">🎤</div><span>Voice message</span></div>
+<div class="attach-item" data-attach="sticker"><div class="attach-icon" style="background:#ff9800">😊</div><span>Sticker</span></div>
+<div class="attach-item" data-attach="location"><div class="attach-icon" style="background:#00bcd4">📍</div><span>Location</span></div>
+<div class="attach-item" data-attach="contact"><div class="attach-icon" style="background:#607d8b">👤</div><span>Contact</span></div>
+<div class="attach-item" data-attach="poll"><div class="attach-icon" style="background:#795548">📊</div><span>Poll</span></div>
+</div>
+<div class="p-3 flex items-end gap-2">
+<button id="attachBtn" class="p-2.5 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 shrink-0" title="Attach">
+<svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"/></svg>
+</button>
+<div class="flex-1"><textarea id="chatInput" rows="1" placeholder="Message" class="w-full resize-none px-4 py-2.5 rounded-2xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-tg-blue/40 text-sm max-h-32"></textarea></div>
+<button id="sendBtn" class="p-2.5 rounded-full bg-tg-blue hover:bg-tg-blue-dark text-white shrink-0"><svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg></button>
+</div></div>
+</div></div>
 
-      <div class="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-        <a href="#chat" class="w-full sm:w-auto px-8 py-3.5 rounded-xl bg-tg-blue hover:bg-tg-blue-dark text-white font-semibold shadow-lg shadow-blue-500/25 transition transform hover:-translate-y-0.5">
-          Open Chat
-        </a>
-        <a href="#categories" class="w-full sm:w-auto px-8 py-3.5 rounded-xl border border-slate-300 dark:border-slate-700 hover:border-brand-500 font-semibold transition">
-          Explore Categories
-        </a>
-      </div>
-    </div>
-  </header>
+<input type="file" id="chatFileInput" class="hidden" accept="*/*">
+<p class="mt-6 text-center text-sm text-slate-500">Full Telegram-style file & communication support (demo). Messages persist in browser.</p>
+</div></section>
 
-  <!-- Vision -->
-  <section id="vision" class="py-20 sm:py-28">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center max-w-3xl mx-auto mb-16">
-        <h2 class="font-display text-3xl sm:text-4xl font-bold">The Vision</h2>
-        <p class="mt-4 text-lg text-slate-600 dark:text-slate-400">
-          A single beautiful platform where anyone can host, discover, share and talk — grouped by type, with Telegram-style chat built in.
-        </p>
-      </div>
+<section id="library" class="py-20"><div class="max-w-7xl mx-auto px-4 grid lg:grid-cols-2 gap-12 items-center">
+<div><h2 class="font-display text-3xl sm:text-4xl font-bold">Bookstore & Library</h2><p class="mt-4 text-lg text-slate-600 dark:text-slate-400">Open contribution of books, papers and guides.</p></div>
+<div class="grid grid-cols-2 gap-4">
+<div class="p-5 rounded-xl bg-white dark:bg-slate-900 border text-center"><div class="text-2xl mb-2">📖</div><div class="font-medium text-sm">Books</div></div>
+<div class="p-5 rounded-xl bg-white dark:bg-slate-900 border text-center"><div class="text-2xl mb-2">📄</div><div class="font-medium text-sm">Papers</div></div>
+</div></div></section>
 
-      <div class="grid md:grid-cols-4 gap-6">
-        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-          <div class="text-2xl mb-3">📦</div>
-          <h3 class="font-semibold">Host Everything</h3>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Apps, webs, files, videos, books…</p>
-        </div>
-        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-          <div class="text-2xl mb-3">🏷️</div>
-          <h3 class="font-semibold">Grouped by Type</h3>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Smart categories for instant discovery</p>
-        </div>
-        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-          <div class="text-2xl mb-3">💬</div>
-          <h3 class="font-semibold">Telegram-style Chat</h3>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Conversations, media, groups — same feel</p>
-        </div>
-        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800">
-          <div class="text-2xl mb-3">🌍</div>
-          <h3 class="font-semibold">Open Contribution</h3>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Anyone can upload and join</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<section id="market" class="py-20 bg-slate-100/70 dark:bg-slate-900/50"><div class="max-w-7xl mx-auto px-4 text-center"><h2 class="font-display text-3xl sm:text-4xl font-bold">Online Market</h2><p class="mt-4 text-lg text-slate-600 dark:text-slate-400">Digital products, templates, courses and services.</p></div></section>
 
-  <!-- Categories -->
-  <section id="categories" class="py-20 sm:py-28 bg-slate-100/70 dark:bg-slate-900/50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-14">
-        <h2 class="font-display text-3xl sm:text-4xl font-bold">Categories</h2>
-        <p class="mt-3 text-slate-600 dark:text-slate-400">Everything organized — including Chat</p>
-      </div>
+<section id="upload" class="py-20"><div class="max-w-3xl mx-auto px-4">
+<div class="text-center mb-10"><h2 class="font-display text-3xl sm:text-4xl font-bold">Upload to the Hub</h2></div>
+<form id="uploadForm" class="bg-white dark:bg-slate-900 rounded-2xl border p-6 sm:p-8 space-y-5">
+<div><label class="block text-sm font-medium mb-1.5">Title</label><input type="text" id="title" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-transparent"></div>
+<div class="grid sm:grid-cols-2 gap-5">
+<div><label class="block text-sm font-medium mb-1.5">Category</label><select id="category" required class="w-full px-4 py-2.5 rounded-xl border bg-white dark:bg-slate-900"><option value="">Select…</option><option value="app">App</option><option value="web">Website</option><option value="file">File</option><option value="video">Video</option><option value="book">Book</option></select></div>
+<div><label class="block text-sm font-medium mb-1.5">Level</label><select id="level" class="w-full px-4 py-2.5 rounded-xl border bg-white dark:bg-slate-900"><option value="everyone">Everyone</option><option value="beginner">Beginner</option></select></div>
+</div>
+<div><label class="block text-sm font-medium mb-1.5">Description</label><textarea id="description" rows="3" required class="w-full px-4 py-2.5 rounded-xl border bg-transparent"></textarea></div>
+<div><label class="block text-sm font-medium mb-1.5">File</label><div id="uploadArea" class="border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-xl p-8 text-center cursor-pointer"><div class="text-3xl mb-2">📤</div><p class="text-sm">Click or drag & drop</p><input type="file" id="fileInput" class="hidden" multiple></div></div>
+<div class="flex items-start gap-3"><input type="checkbox" id="agree" required class="mt-1"><label for="agree" class="text-sm">I have the rights to share this content.</label></div>
+<button type="submit" class="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold">Upload</button>
+<div id="uploadMessage" class="text-center text-sm hidden"></div>
+</form></div></section>
 
-      <div class="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
-        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500/50 transition">
-          <div class="text-3xl mb-4">📱</div>
-          <h3 class="font-semibold text-lg">Apps</h3>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Mobile & desktop applications, PWAs, games and tools.</p>
-        </div>
-        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500/50 transition">
-          <div class="text-3xl mb-4">🌐</div>
-          <h3 class="font-semibold text-lg">Websites & Web Apps</h3>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Full sites, landing pages, dashboards and interactive experiences.</p>
-        </div>
-        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500/50 transition">
-          <div class="text-3xl mb-4">📁</div>
-          <h3 class="font-semibold text-lg">Files</h3>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Documents, code, archives, images, spreadsheets and any digital asset.</p>
-        </div>
-        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500/50 transition">
-          <div class="text-3xl mb-4">🎬</div>
-          <h3 class="font-semibold text-lg">Videos</h3>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Tutorials, presentations, creative work and educational content.</p>
-        </div>
-        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500/50 transition">
-          <div class="text-3xl mb-4">📚</div>
-          <h3 class="font-semibold text-lg">Bookstore & Library</h3>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Books, papers, guides and knowledge collections.</p>
-        </div>
-        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500/50 transition">
-          <div class="text-3xl mb-4">💬</div>
-          <h3 class="font-semibold text-lg">Chat</h3>
-          <p class="mt-2 text-sm text-slate-600 dark:text-slate-400">Telegram-style messaging, groups, media sharing — integrated everywhere.</p>
-        </div>
-      </div>
-    </div>
-  </section>
+<footer class="border-t py-10"><div class="max-w-7xl mx-auto px-4 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500"><div class="flex items-center gap-2"><span class="w-6 h-6 rounded bg-gradient-to-br from-brand-500 to-emerald-600 flex items-center justify-center text-white text-xs font-bold">G</span><span>Gizachew Hub</span></div><p>© 2026 Gizachew — Full Telegram file & communication support</p></div></footer>
 
-  <!-- Projects -->
-  <section id="projects" class="py-20 sm:py-28">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-14">
-        <h2 class="font-display text-3xl sm:text-4xl font-bold">Featured Projects</h2>
-        <p class="mt-3 text-slate-600 dark:text-slate-400">Real work by Gizachew</p>
-      </div>
-
-      <div class="grid md:grid-cols-2 gap-8">
-        <a href="https://github.com/GizachewL/mind-summit" target="_blank" rel="noopener" class="group block p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500/60 transition shadow-sm hover:shadow-lg">
-          <span class="inline-block px-3 py-1 rounded-full text-xs font-medium bg-brand-100 dark:bg-brand-900/40 text-brand-700 dark:text-brand-300 mb-3">App / Game</span>
-          <h3 class="font-display text-2xl font-semibold group-hover:text-brand-600 dark:group-hover:text-brand-400 transition">Mind Summit</h3>
-          <p class="mt-3 text-slate-600 dark:text-slate-400">Bilingual offline-friendly brain-challenge game with daily puzzles, ranks, XP and mobile apps.</p>
-        </a>
-
-        <a href="https://github.com/GizachewL/gebeta" target="_blank" rel="noopener" class="group block p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500/60 transition shadow-sm hover:shadow-lg">
-          <span class="inline-block px-3 py-1 rounded-full text-xs font-medium bg-amber-100 dark:bg-amber-900/40 text-amber-800 dark:text-amber-300 mb-3">Game / Culture</span>
-          <h3 class="font-display text-2xl font-semibold group-hover:text-brand-600 dark:group-hover:text-brand-400 transition">Gebeta (ገበጣ)</h3>
-          <p class="mt-3 text-slate-600 dark:text-slate-400">Traditional Ethiopian strategy game with history, AI and cultural context.</p>
-        </a>
-
-        <a href="https://github.com/GizachewL/landing-gear-overhaul-tracker" target="_blank" rel="noopener" class="group block p-8 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 hover:border-brand-500/60 transition shadow-sm hover:shadow-lg">
-          <span class="inline-block px-3 py-1 rounded-full text-xs font-medium bg-blue-100 dark:bg-blue-900/40 text-blue-800 dark:text-blue-300 mb-3">Web App</span>
-          <h3 class="font-display text-2xl font-semibold group-hover:text-brand-600 dark:group-hover:text-brand-400 transition">Landing Gear Overhaul Tracker</h3>
-          <p class="mt-3 text-slate-600 dark:text-slate-400">Modern Streamlit app replacing Excel — tracks units, parts and progress with SQLite.</p>
-        </a>
-
-        <div class="p-8 rounded-2xl bg-gradient-to-br from-brand-50 to-emerald-50 dark:from-brand-950/40 dark:to-emerald-950/30 border border-brand-200/50 dark:border-brand-800/40 flex flex-col justify-center">
-          <h3 class="font-display text-xl font-semibold">More coming</h3>
-          <p class="mt-2 text-slate-600 dark:text-slate-400 text-sm">Additional tools and the growing Hub.</p>
-          <a href="https://github.com/GizachewL" target="_blank" rel="noopener" class="mt-4 inline-flex items-center gap-1 text-brand-600 dark:text-brand-400 font-medium text-sm hover:underline">View all on GitHub →</a>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- TELEGRAM-STYLE CHAT SECTION -->
-  <section id="chat" class="py-16 sm:py-24 bg-slate-100/70 dark:bg-slate-900/50">
-    <div class="max-w-6xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-10">
-        <h2 class="font-display text-3xl sm:text-4xl font-bold">Chat — Exactly like Telegram</h2>
-        <p class="mt-3 text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">
-          Same layout, bubbles, input bar, media support and dark mode. Full real-time multi-user chat needs a backend — this is the complete visual & interaction experience ready to connect.
-        </p>
-      </div>
-
-      <!-- Chat Window -->
-      <div class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 shadow-xl overflow-hidden flex flex-col md:flex-row h-[620px] max-h-[80vh]">
-        
-        <!-- Left: Conversations list (Telegram style) -->
-        <div class="w-full md:w-80 border-r border-slate-200 dark:border-slate-800 flex flex-col bg-slate-50 dark:bg-slate-950">
-          <div class="p-4 border-b border-slate-200 dark:border-slate-800 flex items-center gap-3">
-            <div class="w-10 h-10 rounded-full bg-gradient-to-br from-brand-500 to-emerald-600 flex items-center justify-center text-white font-bold">G</div>
-            <div class="flex-1 min-w-0">
-              <div class="font-semibold text-sm truncate">Gizachew Hub</div>
-              <div class="text-xs text-slate-500">online</div>
-            </div>
-            <button class="p-2 rounded-full hover:bg-slate-200 dark:hover:bg-slate-800 text-slate-500">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"/></svg>
-            </button>
-          </div>
-
-          <div class="flex-1 overflow-y-auto">
-            <!-- Conversation items -->
-            <div class="chat-conv active flex items-center gap-3 px-4 py-3 cursor-pointer bg-slate-200/70 dark:bg-slate-800/70" data-chat="hub">
-              <div class="w-12 h-12 rounded-full bg-tg-blue flex items-center justify-center text-white font-bold text-lg shrink-0">H</div>
-              <div class="flex-1 min-w-0">
-                <div class="flex justify-between items-baseline">
-                  <span class="font-medium text-sm truncate">Hub Community</span>
-                  <span class="text-xs text-slate-500">14:32</span>
-                </div>
-                <div class="text-xs text-slate-500 truncate">Welcome to Gizachew Hub Chat!</div>
-              </div>
-            </div>
-
-            <div class="chat-conv flex items-center gap-3 px-4 py-3 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800/50" data-chat="support">
-              <div class="w-12 h-12 rounded-full bg-emerald-500 flex items-center justify-center text-white font-bold text-lg shrink-0">S</div>
-              <div class="flex-1 min-w-0">
-                <div class="flex justify-between items-baseline">
-                  <span class="font-medium text-sm truncate">Support</span>
-                  <span class="text-xs text-slate-500">Yesterday</span>
-                </div>
-                <div class="text-xs text-slate-500 truncate">How can we help you today?</div>
-              </div>
-            </div>
-
-            <div class="chat-conv flex items-center gap-3 px-4 py-3 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800/50" data-chat="mind">
-              <div class="w-12 h-12 rounded-full bg-violet-500 flex items-center justify-center text-white font-bold text-lg shrink-0">M</div>
-              <div class="flex-1 min-w-0">
-                <div class="flex justify-between items-baseline">
-                  <span class="font-medium text-sm truncate">Mind Summit Players</span>
-                  <span class="text-xs text-slate-500">Mon</span>
-                </div>
-                <div class="text-xs text-slate-500 truncate">New daily climb is live 🔥</div>
-              </div>
-            </div>
-
-            <div class="chat-conv flex items-center gap-3 px-4 py-3 cursor-pointer hover:bg-slate-100 dark:hover:bg-slate-800/50" data-chat="gebeta">
-              <div class="w-12 h-12 rounded-full bg-amber-500 flex items-center justify-center text-white font-bold text-lg shrink-0">ገ</div>
-              <div class="flex-1 min-w-0">
-                <div class="flex justify-between items-baseline">
-                  <span class="font-medium text-sm truncate">Gebeta Community</span>
-                  <span class="text-xs text-slate-500">Sun</span>
-                </div>
-                <div class="text-xs text-slate-500 truncate">Who wants a rematch?</div>
-              </div>
-            </div>
-          </div>
-        </div>
-
-        <!-- Right: Active chat -->
-        <div class="flex-1 flex flex-col min-w-0">
-          <!-- Chat header -->
-          <div class="px-4 py-3 border-b border-slate-200 dark:border-slate-800 flex items-center gap-3 bg-white dark:bg-slate-900">
-            <div class="w-10 h-10 rounded-full bg-tg-blue flex items-center justify-center text-white font-bold">H</div>
-            <div class="flex-1 min-w-0">
-              <div class="font-semibold text-sm" id="chatTitle">Hub Community</div>
-              <div class="text-xs text-slate-500" id="chatStatus">1 248 members, 42 online</div>
-            </div>
-            <button class="p-2 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 5v.01M12 12v.01M12 19v.01M12 6a1 1 0 110-2 1 1 0 010 2zm0 7a1 1 0 110-2 1 1 0 010 2zm0 7a1 1 0 110-2 1 1 0 010 2z"/></svg>
-            </button>
-          </div>
-
-          <!-- Messages area -->
-          <div id="messagesArea" class="flex-1 overflow-y-auto p-4 space-y-3 bg-[#e6ebee] dark:bg-slate-950" style="background-image: url('data:image/svg+xml,%3Csvg width=\'60\' height=\'60\' viewBox=\'0 0 60 60\' xmlns=\'http://www.w3.org/2000/svg\'%3E%3Cg fill=\'none\' fill-rule=\'evenodd\'%3E%3Cg fill=\'%239C92AC\' fill-opacity=\'0.05\'%3E%3Cpath d=\'M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z\'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E');">
-            <!-- Messages will be injected by JS -->
-          </div>
-
-          <!-- Input bar (exact Telegram style) -->
-          <div class="p-3 border-t border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 flex items-end gap-2">
-            <button class="p-2.5 rounded-full hover:bg-slate-100 dark:hover:bg-slate-800 text-slate-500 shrink-0" title="Attach">
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15.172 7l-6.586 6.586a2 2 0 102.828 2.828l6.414-6.586a4 4 0 00-5.656-5.656l-6.415 6.585a6 6 0 108.486 8.486L20.5 13"/></svg>
-            </button>
-            <div class="flex-1 relative">
-              <textarea id="chatInput" rows="1" placeholder="Message" class="w-full resize-none px-4 py-2.5 rounded-2xl border border-slate-300 dark:border-slate-700 bg-slate-50 dark:bg-slate-800 focus:outline-none focus:ring-2 focus:ring-tg-blue/40 text-sm max-h-32"></textarea>
-            </div>
-            <button id="sendBtn" class="p-2.5 rounded-full bg-tg-blue hover:bg-tg-blue-dark text-white shrink-0 transition">
-              <svg class="w-5 h-5" fill="currentColor" viewBox="0 0 24 24"><path d="M2.01 21L23 12 2.01 3 2 10l15 2-15 2z"/></svg>
-            </button>
-          </div>
-        </div>
-      </div>
-
-      <p class="mt-6 text-center text-sm text-slate-500 dark:text-slate-400">
-        This is a complete Telegram-style interface demo. Messages stay in this browser. Real multi-user chat requires backend + WebSockets.
-      </p>
-    </div>
-  </section>
-
-  <!-- Library -->
-  <section id="library" class="py-20 sm:py-28">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="grid lg:grid-cols-2 gap-12 items-center">
-        <div>
-          <h2 class="font-display text-3xl sm:text-4xl font-bold">Bookstore & Library</h2>
-          <p class="mt-4 text-lg text-slate-600 dark:text-slate-400 leading-relaxed">
-            A living digital library and bookstore. Users can contribute books, papers, guides and educational materials.
-          </p>
-          <ul class="mt-6 space-y-3 text-slate-600 dark:text-slate-400">
-            <li class="flex items-center gap-3"><span class="text-brand-500">✓</span> Open contribution</li>
-            <li class="flex items-center gap-3"><span class="text-brand-500">✓</span> Categorized by type & topic</li>
-            <li class="flex items-center gap-3"><span class="text-brand-500">✓</span> Multilingual support</li>
-          </ul>
-        </div>
-        <div class="grid grid-cols-2 gap-4">
-          <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center"><div class="text-2xl mb-2">📖</div><div class="font-medium text-sm">Books</div></div>
-          <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center"><div class="text-2xl mb-2">📄</div><div class="font-medium text-sm">Papers</div></div>
-          <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center"><div class="text-2xl mb-2">🎓</div><div class="font-medium text-sm">Guides</div></div>
-          <div class="p-5 rounded-xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800 text-center"><div class="text-2xl mb-2">🗣️</div><div class="font-medium text-sm">Multilingual</div></div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Market -->
-  <section id="market" class="py-20 sm:py-28 bg-slate-100/70 dark:bg-slate-900/50">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
-      <h2 class="font-display text-3xl sm:text-4xl font-bold">Online Market</h2>
-      <p class="mt-4 text-lg text-slate-600 dark:text-slate-400 max-w-2xl mx-auto">Digital products, templates, courses, assets and services — integrated with the same type-based organization and chat.</p>
-      <div class="mt-12 grid sm:grid-cols-3 gap-6 max-w-4xl mx-auto">
-        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"><div class="text-3xl mb-3">🧩</div><h3 class="font-semibold">Templates & Assets</h3></div>
-        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"><div class="text-3xl mb-3">🎓</div><h3 class="font-semibold">Courses</h3></div>
-        <div class="p-6 rounded-2xl bg-white dark:bg-slate-900 border border-slate-200 dark:border-slate-800"><div class="text-3xl mb-3">💼</div><h3 class="font-semibold">Services</h3></div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Upload -->
-  <section id="upload" class="py-20 sm:py-28">
-    <div class="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
-      <div class="text-center mb-10">
-        <h2 class="font-display text-3xl sm:text-4xl font-bold">Upload to the Hub</h2>
-        <p class="mt-3 text-slate-600 dark:text-slate-400">Demo experience — choose type and contribute</p>
-      </div>
-
-      <form id="uploadForm" class="bg-white dark:bg-slate-900 rounded-2xl border border-slate-200 dark:border-slate-800 p-6 sm:p-8 shadow-sm space-y-5">
-        <div>
-          <label class="block text-sm font-medium mb-1.5">Title</label>
-          <input type="text" id="title" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-transparent focus:outline-none focus:ring-2 focus:ring-brand-500/50" placeholder="Clear name for your contribution">
-        </div>
-
-        <div class="grid sm:grid-cols-2 gap-5">
-          <div>
-            <label class="block text-sm font-medium mb-1.5">Category / Type</label>
-            <select id="category" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500/50">
-              <option value="">Select type…</option>
-              <option value="app">App / Game</option>
-              <option value="web">Website / Web App</option>
-              <option value="file">File / Document</option>
-              <option value="video">Video</option>
-              <option value="book">Book / Library</option>
-              <option value="market">Market / Product</option>
-              <option value="other">Other</option>
-            </select>
-          </div>
-          <div>
-            <label class="block text-sm font-medium mb-1.5">Level</label>
-            <select id="level" class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-white dark:bg-slate-900 focus:outline-none focus:ring-2 focus:ring-brand-500/50">
-              <option value="everyone">Everyone</option>
-              <option value="beginner">Beginner</option>
-              <option value="intermediate">Intermediate</option>
-              <option value="advanced">Advanced</option>
-            </select>
-          </div>
-        </div>
-
-        <div>
-          <label class="block text-sm font-medium mb-1.5">Description</label>
-          <textarea id="description" rows="3" required class="w-full px-4 py-2.5 rounded-xl border border-slate-300 dark:border-slate-700 bg-transparent focus:outline-none focus:ring-2 focus:ring-brand-500/50" placeholder="What is this and why is it useful?"></textarea>
-        </div>
-
-        <div>
-          <label class="block text-sm font-medium mb-1.5">File</label>
-          <div id="uploadArea" class="border-2 border-dashed border-slate-300 dark:border-slate-700 rounded-xl p-8 text-center cursor-pointer hover:border-brand-500 hover:bg-brand-50/50 dark:hover:bg-brand-950/20 transition">
-            <div class="text-3xl mb-2">📤</div>
-            <p class="text-sm text-slate-600 dark:text-slate-400">Click or drag & drop your file here</p>
-            <input type="file" id="fileInput" class="hidden" multiple>
-          </div>
-        </div>
-
-        <div class="flex items-start gap-3">
-          <input type="checkbox" id="agree" required class="mt-1 rounded border-slate-300 text-brand-600 focus:ring-brand-500">
-          <label for="agree" class="text-sm text-slate-600 dark:text-slate-400">I confirm I have the rights to share this content.</label>
-        </div>
-
-        <button type="submit" class="w-full py-3 rounded-xl bg-brand-600 hover:bg-brand-700 text-white font-semibold transition">Upload Contribution</button>
-        <div id="uploadMessage" class="text-center text-sm hidden"></div>
-      </form>
-    </div>
-  </section>
-
-  <!-- Footer -->
-  <footer class="border-t border-slate-200 dark:border-slate-800 py-10">
-    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col sm:flex-row items-center justify-between gap-4 text-sm text-slate-500 dark:text-slate-400">
-      <div class="flex items-center gap-2">
-        <span class="w-6 h-6 rounded bg-gradient-to-br from-brand-500 to-emerald-600 flex items-center justify-center text-white text-xs font-bold">G</span>
-        <span>Gizachew Hub</span>
-      </div>
-      <p>© 2026 Gizachew. Universal digital hub with Telegram-style chat.</p>
-    </div>
-  </footer>
-
-  <!-- Floating Chat Button (mobile) -->
-  <button id="floatingChatBtn" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-tg-blue hover:bg-tg-blue-dark text-white shadow-lg shadow-blue-500/40 flex items-center justify-center transition transform hover:scale-105 sm:hidden">
-    <svg class="w-7 h-7" fill="currentColor" viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
-  </button>
-
-  <script src="script.js"></script>
+<button id="floatingChatBtn" class="fixed bottom-6 right-6 z-40 w-14 h-14 rounded-full bg-tg-blue text-white shadow-lg flex items-center justify-center sm:hidden">💬</button>
+<script src="script.js"></script>
 </body>
 </html>

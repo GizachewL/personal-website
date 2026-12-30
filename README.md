@@ -33,7 +33,7 @@ Your site will be available at:
 
 - `index.html` — Complete modern single-page experience
 - `styles.css` — Custom refinements
-- `script.js` — Theme toggle, mobile menu, upload demo, interactions
+- `script.js` — Theme toggle, menu, upload preview, chat demo
 
 ## Current Features (Frontend Showcase)
 
@@ -43,8 +43,10 @@ Your site will be available at:
 - Real project showcase (Mind Summit, Gebeta, Landing Gear Tracker…)
 - Bookstore / Library concept
 - Online Market concept
-- Interactive upload form (demo only — simulates success)
-- Clean, premium aesthetic using Tailwind + custom CSS
+- Upload form preview (nothing is sent)
+- Green theme in plain CSS, with no external libraries or fonts
+- Grouped three-line menu with search
+- Chat demo that stays in the browser
 
 ## Roadmap to Real Platform
 

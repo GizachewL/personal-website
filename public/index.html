@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Tradenest — Everything digital, one place</title>
+<meta name="description" content="Gizachew's hub for apps, websites, files, videos, books and a market, with projects including Mind Summit and Gebeta.">
+<meta name="theme-color" content="#14532d">
+<meta property="og:title" content="Tradenest">
+<meta property="og:description" content="Everything digital, one place.">
+<meta property="og:type" content="website">
+
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2315803d'/%3E%3Ctext x='16' y='23' font-size='20' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3ET%3C/text%3E%3C/svg%3E">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="topbar">
+  <div class="wrap bar">
+    <button id="menuToggle" class="icon-btn" aria-label="Open menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu">
+      <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
+    </button>
+    <a href="#main" class="brand"><span class="logo">T</span>Tradenest</a>
+    <button id="themeToggle" class="icon-btn" aria-label="Switch to dark mode">🌙</button>
+  </div>
+</header>
+
+<dialog id="menu" class="drawer" aria-label="Site menu">
+  <div class="drawer-head">
+    <strong>Menu</strong>
+    <button id="menuClose" class="icon-btn" aria-label="Close menu">✕</button>
+  </div>
+  <label class="sr-only" for="menuSearch">Search menu</label>
+  <input id="menuSearch" type="search" placeholder="Search the menu…" autocomplete="off">
+  <nav aria-label="Main"><div class="group"><h2>Discover</h2><a href="#main">Home</a><a href="#vision">Vision</a><a href="#categories">Categories</a></div><div class="group"><h2>Work</h2><a href="#projects">Projects</a><a href="https://github.com/GizachewL" target="_blank" rel="noopener">GitHub profile ↗</a></div><div class="group"><h2>Trade</h2><a href="#market">Marketplace</a><a href="#market-book">Library</a><a href="#sell">Sell or offer</a><a href="#orders">My orders</a></div><div class="group"><h2>Connect</h2><a href="#chat">Chat</a><a href="#contact">Contact us</a></div><div class="group"><h2>You</h2><a href="#account">Account</a><a href="#privacy">Privacy</a></div></nav>
+</dialog>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap center">
+    <p class="pill">Books, digital files, goods, services, rentals, jobs and barter</p>
+    <h1>Everything digital.<br><span>One place.</span></h1>
+    <p class="lead">A home for what I build today, and the foundation of a hub where anyone can share tomorrow.</p>
+    
+  </div>
+</section>
+
+<section id="vision">
+  <div class="wrap">
+    <h2>The vision</h2>
+    <p class="sub">Host, discover, share and talk in one place.</p>
+    <div class="grid four">
+      <article class="card"><div class="emoji">📦</div><h3>Host everything</h3><p>Apps, sites, files and video side by side.</p></article>
+      <article class="card"><div class="emoji">🏷️</div><h3>Grouped by type</h3><p>Find things by what they are.</p></article>
+      <article class="card"><div class="emoji">💬</div><h3>Rich chat</h3><p>Private and group chats with file sharing.</p></article>
+      <article class="card"><div class="emoji">🌍</div><h3>Open contribution</h3><p>Built so others can add their work.</p></article>
+    </div>
+  </div>
+</section>
+
+<section id="categories" class="alt">
+  <div class="wrap">
+    <h2>Categories</h2>
+    <p class="sub">Pick one to start.</p>
+    <div class="grid three"><a class="card link" href="#market-book"><h3>Books</h3></a><a class="card link" href="#market-digital"><h3>Digital files</h3></a><a class="card link" href="#market-physical"><h3>Goods</h3></a><a class="card link" href="#market-service"><h3>Services</h3></a><a class="card link" href="#market-rental"><h3>Rentals</h3></a><a class="card link" href="#market-job"><h3>Jobs</h3></a><a class="card link" href="#market-barter"><h3>Barter</h3></a>
+    </div>
+  </div>
+</section>
+
+<section id="projects">
+  <div class="wrap">
+    <h2>Featured projects</h2>
+    <p class="sub">Open source, on GitHub.</p>
+    <div class="grid three">
+      <a class="card link" href="https://github.com/GizachewL/mind-summit" target="_blank" rel="noopener"><span class="tag">App</span><h3>Mind Summit</h3><p>Bilingual brain-challenge game.</p></a>
+      <a class="card link" href="https://github.com/GizachewL/gebeta" target="_blank" rel="noopener"><span class="tag">Game</span><h3>Gebeta (<span lang="am">ገበጣ</span>)</h3><p>Traditional Ethiopian strategy game.</p></a>
+    </div>
+  </div>
+</section>
+
+<section id="view"></section>
+</main>
+
+<footer><div class="wrap center"><p>© 2026 Gizachew</p></div></footer>
+<p id="toast" role="status"></p>
+<script src="/socket.io/socket.io.js"></script><script src="script.js"></script><script src="app.js"></script>
+</body>
+</html>

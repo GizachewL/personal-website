@@ -101,4 +101,4 @@ io.use(async(s,n)=>{s.user=await userFrom(s.handshake.headers.cookie);n(s.user?u
 io.on('connection',s=>s.join('u:'+s.user.id));
 mongoose.connect(E.MONGODB_URI).then(async()=>{const email=E.OWNER_EMAIL?.toLowerCase();
  if(email&&E.OWNER_PASSWORD?.length>=10&&!await User.exists({role:'owner'}))await User.findOneAndUpdate({email},{name:'Owner',role:'owner',hash:await bcrypt.hash(E.OWNER_PASSWORD,12)},{upsert:true});
- server.listen(E.PORT||3000,()=>console.log('TradeNest running'))});
+ server.listen(E.PORT||3000,()=>console.log('Tradenest running'))});

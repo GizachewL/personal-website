@@ -3,116 +3,16 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Gizachew Hub — Everything digital, one place</title>
+<title>TradeNest — Everything digital, one place</title>
 <meta name="description" content="Gizachew's hub for apps, websites, files, videos, books and a market, with projects including Mind Summit and Gebeta.">
 <meta name="theme-color" content="#14532d">
-<meta property="og:title" content="Gizachew Hub">
+<meta property="og:title" content="TradeNest">
 <meta property="og:description" content="Everything digital, one place.">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://gizachewl.github.io/personal-website/">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2315803d'/%3E%3Ctext x='16' y='23' font-size='20' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3EG%3C/text%3E%3C/svg%3E">
-<script>try{var t=localStorage.getItem('theme');if(t==='dark'||(!t&&matchMedia('(prefers-color-scheme: dark)').matches))document.documentElement.classList.add('dark')}catch(e){}</script>
-<style>
-:root{--bg:#f6fdf8;--alt:#eaf8ee;--card:#fff;--text:#14532d;--soft:#166534;--accent:#15803d;--line:#bbe5c8;--own:#d9f7e2;--on-accent:#fff;color-scheme:light}
-.dark{--bg:#04120a;--alt:#071a0f;--card:#0b2415;--text:#bbf7d0;--soft:#86efac;--accent:#4ade80;--line:#1d4a2e;--own:#14532d;--on-accent:#04120a;color-scheme:dark}
-*{box-sizing:border-box;margin:0;padding:0}
-[hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:72px}
-body{background:var(--bg);color:var(--text);font:16px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,"Noto Sans Ethiopic",sans-serif}
-a{color:var(--accent)}
-:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
-.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
-.skip{position:absolute;left:8px;top:-60px;z-index:100;background:var(--card);padding:8px 14px;border-radius:8px}
-.skip:focus{top:8px}
-.wrap{width:min(1120px,100% - 32px);margin-inline:auto}
-.narrow{max-width:640px}
-.center{text-align:center}
 
-.topbar{position:sticky;top:0;z-index:20;background:var(--bg);border-bottom:1px solid var(--line)}
-.bar{display:flex;align-items:center;gap:12px;height:64px}
-.brand{display:flex;align-items:center;gap:8px;font-weight:800;font-size:1.2rem;color:var(--text);text-decoration:none;margin-right:auto}
-.logo,.avatar{display:inline-grid;place-items:center;width:34px;height:34px;flex:none;border-radius:10px;background:var(--accent);color:var(--on-accent);font-weight:700}
-.icon-btn{display:inline-grid;place-items:center;flex:none;width:44px;height:44px;border:0;border-radius:10px;background:none;color:var(--text);font-size:1.25rem;cursor:pointer}
-.icon-btn:hover,.drawer a:hover,.attach-menu button:hover{background:var(--alt)}
-
-.drawer{position:fixed;inset:0 auto 0 0;margin:0;width:min(320px,86vw);height:100dvh;max-height:none;border:0;border-right:1px solid var(--line);background:var(--card);color:var(--text);padding:16px;overflow-y:auto}
-.drawer::backdrop{background:rgb(2 20 10/.55)}
-.drawer[open]{animation:slide .22s ease-out}
-@keyframes slide{from{transform:translateX(-100%)}}
-.drawer-head{display:flex;justify-content:space-between;align-items:center;margin-bottom:8px}
-.group{margin-top:18px}
-.group h2{font-size:.75rem;text-transform:uppercase;letter-spacing:.1em;color:var(--soft);margin-bottom:4px}
-.group a{display:block;padding:10px 12px;border-radius:10px;text-decoration:none;font-weight:600;color:var(--text)}
-
-section{padding:72px 0}
-.alt{background:var(--alt)}
-h1{font-size:clamp(2.4rem,8vw,4.8rem);line-height:1.08;letter-spacing:-.03em}
-h1 span{color:var(--accent)}
-section h2{font-size:clamp(1.7rem,4vw,2.4rem);text-align:center;line-height:1.2}
-.sub{text-align:center;color:var(--soft);margin:8px 0 36px}
-.hero{padding:96px 0;background:radial-gradient(ellipse at 50% 0,var(--own),transparent 70%)}
-.pill{display:inline-block;padding:4px 14px;border:1px solid var(--line);border-radius:99px;font-size:.9rem;margin-bottom:24px}
-.lead{max-width:600px;margin:20px auto 0;font-size:1.15rem;color:var(--soft)}
-.actions{display:flex;gap:12px;justify-content:center;flex-wrap:wrap;margin-top:32px}
-.btn{display:inline-block;padding:12px 24px;border:2px solid var(--accent);border-radius:12px;background:var(--accent);color:var(--on-accent);font:inherit;font-weight:700;text-decoration:none;cursor:pointer}
-.btn.ghost{background:none;color:var(--accent)}
-
-.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(min(100%,230px),1fr))}
-.grid.three{grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr))}
-.card{background:var(--card);border:1px solid var(--line);border-radius:18px;padding:24px;color:var(--text);text-decoration:none}
-.card p{color:var(--soft)}
-.link{transition:transform .2s,border-color .2s}
-.link:hover{transform:translateY(-4px);border-color:var(--accent)}
-.emoji{font-size:2rem}
-.tag{display:inline-block;padding:2px 12px;border-radius:99px;background:var(--own);font-size:.8rem;font-weight:700;margin-bottom:10px}
-
-input,select,textarea{font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:10px;padding:10px 12px;width:100%}
-::placeholder{color:var(--soft);opacity:.8}
-form label{display:block;font-weight:600;margin:16px 0 6px}
-.drop{border:2px dashed var(--line);border-radius:12px;padding:20px;text-align:center}
-.drop.dragover{border-color:var(--accent);background:var(--own)}
-form .check{display:flex;gap:10px;font-weight:400}
-.check input{width:auto;accent-color:var(--accent)}
-form .btn{width:100%;margin-top:8px}
-#uploadMessage{margin-top:12px;text-align:center}
-
-.chat{display:flex;height:620px;max-height:85dvh;background:var(--card);border:1px solid var(--line);border-radius:18px;overflow:hidden}
-.chat-list{width:240px;flex:none;border-right:1px solid var(--line);overflow:auto}
-.chat-conv{display:flex;align-items:center;gap:10px;width:100%;padding:12px;border:0;background:none;color:var(--text);font:inherit;font-weight:600;text-align:left;cursor:pointer;white-space:nowrap}
-.chat-conv.active{background:var(--own)}
-.chat-main{flex:1;display:flex;flex-direction:column;min-width:0}
-.chat-head{display:flex;justify-content:space-between;align-items:center;padding:10px 14px;border-bottom:1px solid var(--line)}
-.small-btn{border:1px solid var(--line);background:none;color:var(--soft);border-radius:8px;padding:4px 10px;cursor:pointer}
-#messagesArea{flex:1;overflow-y:auto;padding:14px;background:var(--bg)}
-.row{display:flex;margin-bottom:8px}
-.row.own{justify-content:flex-end}
-.bubble{max-width:80%;padding:8px 12px;border-radius:14px;background:var(--card);border:1px solid var(--line);overflow-wrap:anywhere}
-.own .bubble{background:var(--own)}
-.sender,.quote{font-size:.8rem;font-weight:700;color:var(--accent)}
-.quote{border-left:3px solid var(--accent);padding-left:8px;margin-bottom:4px}
-.meta{display:flex;justify-content:flex-end;gap:8px;font-size:.72rem;color:var(--soft)}
-.meta button{border:0;background:none;color:inherit;font:inherit;text-decoration:underline;cursor:pointer}
-.bubble img,.bubble video{display:block;max-width:100%;max-height:220px;border-radius:10px}
-.sticker{font-size:4rem;line-height:1.2}
-.poll button{display:block;width:100%;margin-top:6px;padding:6px 10px;text-align:left;border:1px solid var(--line);border-radius:8px;background:var(--alt);color:var(--text);font:inherit;cursor:pointer}
-.poll button[aria-pressed=true]{border-color:var(--accent);font-weight:700}
-.chat-input-area{position:relative;border-top:1px solid var(--line)}
-.compose{display:flex;align-items:flex-end;gap:8px;padding:10px}
-.compose textarea{resize:none;max-height:120px}
-.compose .btn{padding:9px 16px}
-.reply-bar{display:flex;justify-content:space-between;gap:10px;padding:6px 12px;background:var(--alt);font-size:.85rem}
-.attach-menu{position:absolute;bottom:100%;left:10px;display:grid;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:6px;box-shadow:0 8px 30px rgb(0 0 0/.2);max-height:340px;overflow:auto}
-.attach-menu button{border:0;background:none;color:var(--text);font:inherit;text-align:left;padding:8px 14px;border-radius:8px;cursor:pointer}
-
-footer{border-top:1px solid var(--line);padding:32px 0}
-@media(max-width:700px){
-  section{padding:56px 0}
-  .chat{flex-direction:column}
-  .chat-list{width:100%;display:flex;border-right:0;border-bottom:1px solid var(--line)}
-  .chat-conv{width:auto}
-}
-@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}html{scroll-behavior:auto}}
-</style>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%2315803d'/%3E%3Ctext x='16' y='23' font-size='20' font-family='sans-serif' font-weight='700' text-anchor='middle' fill='white'%3ET%3C/text%3E%3C/svg%3E">
+<script src="theme.js"></script>
+<link rel="stylesheet" href="styles.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -122,7 +22,7 @@ footer{border-top:1px solid var(--line);padding:32px 0}
     <button id="menuToggle" class="icon-btn" aria-label="Open menu" aria-haspopup="dialog" aria-expanded="false" aria-controls="menu">
       <svg viewBox="0 0 24 24" width="26" height="26" aria-hidden="true"><path d="M4 6h16M4 12h16M4 18h16" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"/></svg>
     </button>
-    <a href="#main" class="brand"><span class="logo">G</span>Gizachew Hub</a>
+    <a href="#main" class="brand"><span class="logo">T</span>TradeNest</a>
     <button id="themeToggle" class="icon-btn" aria-label="Switch to dark mode">🌙</button>
   </div>
 </header>
@@ -134,24 +34,16 @@ footer{border-top:1px solid var(--line);padding:32px 0}
   </div>
   <label class="sr-only" for="menuSearch">Search menu</label>
   <input id="menuSearch" type="search" placeholder="Search the menu…" autocomplete="off">
-  <nav aria-label="Main">
-    <div class="group"><h2>Discover</h2><a href="#main">Home</a><a href="#vision">Vision</a><a href="#categories">Categories</a></div>
-    <div class="group"><h2>Work</h2><a href="#projects">Projects</a><a href="https://github.com/GizachewL" target="_blank" rel="noopener">GitHub profile ↗</a></div>
-    <div class="group"><h2>Connect &amp; share</h2><a href="#chat">Chat</a><a href="#upload">Upload</a></div>
-    <div class="group"><h2>Learn &amp; shop</h2><a href="#library">Library</a><a href="#market">Market</a></div>
-  </nav>
+  <nav aria-label="Main"><div class="group"><h2>Discover</h2><a href="#main">Home</a><a href="#vision">Vision</a><a href="#categories">Categories</a></div><div class="group"><h2>Work</h2><a href="#projects">Projects</a><a href="https://github.com/GizachewL" target="_blank" rel="noopener">GitHub profile ↗</a></div><div class="group"><h2>Trade</h2><a href="#market">Marketplace</a><a href="#market-book">Library</a><a href="#sell">Sell or offer</a><a href="#orders">My orders</a></div><div class="group"><h2>Connect</h2><a href="#chat">Chat</a><a href="#contact">Contact us</a></div><div class="group"><h2>You</h2><a href="#account">Account</a><a href="#privacy">Privacy</a></div></nav>
 </dialog>
 
 <main id="main">
 <section class="hero">
   <div class="wrap center">
-    <p class="pill">Apps · Websites · Files · Videos · Books · Market</p>
+    <p class="pill">Books, digital files, goods, services, rentals, jobs and barter</p>
     <h1>Everything digital.<br><span>One place.</span></h1>
     <p class="lead">A home for what I build today, and the foundation of a hub where anyone can share tomorrow.</p>
-    <div class="actions">
-      <a class="btn" href="#projects">See my projects</a>
-      <a class="btn ghost" href="#categories">Explore the hub</a>
-    </div>
+    
   </div>
 </section>
 
@@ -162,7 +54,7 @@ footer{border-top:1px solid var(--line);padding:32px 0}
     <div class="grid four">
       <article class="card"><div class="emoji">📦</div><h3>Host everything</h3><p>Apps, sites, files and video side by side.</p></article>
       <article class="card"><div class="emoji">🏷️</div><h3>Grouped by type</h3><p>Find things by what they are.</p></article>
-      <article class="card"><div class="emoji">💬</div><h3>Rich chat</h3><p>Photos, video, documents, polls and more.</p></article>
+      <article class="card"><div class="emoji">💬</div><h3>Rich chat</h3><p>Private and group chats with file sharing.</p></article>
       <article class="card"><div class="emoji">🌍</div><h3>Open contribution</h3><p>Built so others can add their work.</p></article>
     </div>
   </div>
@@ -172,13 +64,7 @@ footer{border-top:1px solid var(--line);padding:32px 0}
   <div class="wrap">
     <h2>Categories</h2>
     <p class="sub">Pick one to start.</p>
-    <div class="grid three">
-      <a class="card link" href="#upload" data-category="app"><div class="emoji">📱</div><h3>Apps</h3><p>Mobile, desktop, games and tools.</p></a>
-      <a class="card link" href="#upload" data-category="web"><div class="emoji">🌐</div><h3>Websites</h3><p>Sites and web apps.</p></a>
-      <a class="card link" href="#upload" data-category="file"><div class="emoji">📁</div><h3>Files</h3><p>Documents and downloads.</p></a>
-      <a class="card link" href="#upload" data-category="video"><div class="emoji">🎬</div><h3>Videos</h3><p>Clips, lessons and demos.</p></a>
-      <a class="card link" href="#library"><div class="emoji">📚</div><h3>Library</h3><p>Books, papers and guides.</p></a>
-      <a class="card link" href="#chat"><div class="emoji">💬</div><h3>Chat</h3><p>Try the chat demo.</p></a>
+    <div class="grid three"><a class="card link" href="#market-book"><h3>Books</h3></a><a class="card link" href="#market-digital"><h3>Digital files</h3></a><a class="card link" href="#market-physical"><h3>Goods</h3></a><a class="card link" href="#market-service"><h3>Services</h3></a><a class="card link" href="#market-rental"><h3>Rentals</h3></a><a class="card link" href="#market-job"><h3>Jobs</h3></a><a class="card link" href="#market-barter"><h3>Barter</h3></a>
     </div>
   </div>
 </section>
@@ -190,307 +76,15 @@ footer{border-top:1px solid var(--line);padding:32px 0}
     <div class="grid three">
       <a class="card link" href="https://github.com/GizachewL/mind-summit" target="_blank" rel="noopener"><span class="tag">App</span><h3>Mind Summit</h3><p>Bilingual brain-challenge game.</p></a>
       <a class="card link" href="https://github.com/GizachewL/gebeta" target="_blank" rel="noopener"><span class="tag">Game</span><h3>Gebeta (<span lang="am">ገበጣ</span>)</h3><p>Traditional Ethiopian strategy game.</p></a>
-      <a class="card link" href="https://github.com/GizachewL/landing-gear-overhaul-tracker" target="_blank" rel="noopener"><span class="tag">Tool</span><h3>Landing Gear Overhaul Tracker</h3><p>Streamlit production tool.</p></a>
     </div>
   </div>
 </section>
 
-<section id="chat" class="alt">
-  <div class="wrap">
-    <h2>Chat</h2>
-    <p class="sub">A Telegram-style demo. Messages stay in your browser and are not sent to anyone.</p>
-    <div class="chat">
-      <aside class="chat-list" aria-label="Conversations">
-        <button class="chat-conv active" data-chat="hub"><span class="avatar">H</span>Hub Community</button>
-        <button class="chat-conv" data-chat="support"><span class="avatar">S</span>Support</button>
-        <button class="chat-conv" data-chat="mind"><span class="avatar">M</span>Mind Summit</button>
-        <button class="chat-conv" data-chat="gebeta"><span class="avatar">ገ</span>Gebeta</button>
-      </aside>
-      <div class="chat-main">
-        <div class="chat-head"><strong id="chatTitle">Hub Community</strong><button id="clearChat" class="small-btn">Reset demo</button></div>
-        <div id="messagesArea" role="log" aria-live="polite"></div>
-        <div class="chat-input-area">
-          <div id="replyBar" class="reply-bar" hidden><span id="replyText"></span><button id="cancelReply" class="small-btn" aria-label="Cancel reply">✕</button></div>
-          <div id="attachMenu" class="attach-menu" hidden>
-            <button data-attach="photo">🖼️ Photo</button>
-            <button data-attach="video">🎬 Video</button>
-            <button data-attach="document">📄 Document</button>
-            <button data-attach="voice">🎤 Sample voice note</button>
-            <button data-attach="sticker">😊 Sticker</button>
-            <button data-attach="location">📍 Sample location</button>
-            <button data-attach="contact">👤 Sample contact</button>
-            <button data-attach="poll">📊 Poll</button>
-          </div>
-          <div class="compose">
-            <button id="attachBtn" class="icon-btn" aria-label="Attach" aria-expanded="false">📎</button>
-            <label class="sr-only" for="chatInput">Message</label>
-            <textarea id="chatInput" rows="1" placeholder="Message"></textarea>
-            <button id="sendBtn" class="btn" aria-label="Send">➤</button>
-          </div>
-        </div>
-      </div>
-    </div>
-    <input type="file" id="chatFileInput" hidden>
-  </div>
-</section>
-
-<section id="library">
-  <div class="wrap">
-    <h2>Bookstore &amp; Library</h2>
-    <p class="sub">Open contribution of books, papers and guides.</p>
-    <div class="grid three">
-      <article class="card"><div class="emoji">📖</div><h3>Books</h3><p>Coming soon.</p></article>
-      <article class="card"><div class="emoji">📄</div><h3>Papers</h3><p>Coming soon.</p></article>
-      <article class="card"><div class="emoji">🧭</div><h3>Guides</h3><p>Coming soon.</p></article>
-    </div>
-  </div>
-</section>
-
-<section id="market" class="alt">
-  <div class="wrap center">
-    <h2>Online market</h2>
-    <p class="sub">Digital products, templates, courses and services. Coming soon.</p>
-  </div>
-</section>
-
-<section id="upload">
-  <div class="wrap narrow">
-    <h2>Upload to the Hub</h2>
-    <p class="sub">Preview only: nothing is uploaded or stored yet.</p>
-    <form id="uploadForm" class="card">
-      <label for="title">Title</label><input id="title" type="text" required maxlength="120">
-      <label for="category">Category</label>
-      <select id="category" required><option value="">Select…</option><option value="app">App</option><option value="web">Website</option><option value="file">File</option><option value="video">Video</option><option value="book">Book</option></select>
-      <label for="level">Level</label>
-      <select id="level"><option>Everyone</option><option>Beginner</option></select>
-      <label for="description">Description</label><textarea id="description" rows="3" required></textarea>
-      <label for="fileInput">File</label>
-      <div id="uploadArea" class="drop"><input id="fileInput" type="file" multiple required><p>Choose files or drag them here</p></div>
-      <label class="check"><input id="agree" type="checkbox" required> I have the rights to share this content.</label>
-      <button class="btn" type="submit">Check submission</button>
-      <p id="uploadMessage" role="status" hidden></p>
-    </form>
-  </div>
-</section>
+<section id="view"></section>
 </main>
 
-<footer><div class="wrap center"><p>© 2026 Gizachew · <a href="https://github.com/GizachewL" target="_blank" rel="noopener">GitHub</a> · <a href="#main">Back to top</a></p></div></footer>
-<script>
-const $ = id => document.getElementById(id);
-// Storage can be blocked (private mode, sandboxed frames), so never let it break the page.
-const store = {
-  get(k) { try { return localStorage.getItem(k); } catch { return null; } },
-  set(k, v) { try { localStorage.setItem(k, v); } catch {} }
-};
-
-// ===== Theme =====
-const root = document.documentElement;
-function labelTheme() {
-  const dark = root.classList.contains('dark');
-  $('themeToggle').textContent = dark ? '☀️' : '🌙';
-  $('themeToggle').setAttribute('aria-label', dark ? 'Switch to light mode' : 'Switch to dark mode');
-}
-$('themeToggle').addEventListener('click', () => {
-  root.classList.toggle('dark');
-  store.set('theme', root.classList.contains('dark') ? 'dark' : 'light');
-  labelTheme();
-});
-labelTheme();
-
-// ===== Menu =====
-const menu = $('menu'), menuToggle = $('menuToggle'), menuSearch = $('menuSearch');
-function filterMenu() {
-  const q = menuSearch.value.trim().toLowerCase();
-  menu.querySelectorAll('.group').forEach(group => {
-    let any = false;
-    group.querySelectorAll('a').forEach(a => {
-      a.hidden = !a.textContent.toLowerCase().includes(q);
-      any = any || !a.hidden;
-    });
-    group.hidden = !any;
-  });
-}
-menuToggle.addEventListener('click', () => {
-  menuSearch.value = '';
-  filterMenu();
-  menu.showModal();
-  menuToggle.setAttribute('aria-expanded', 'true');
-});
-menuSearch.addEventListener('input', filterMenu);
-$('menuClose').addEventListener('click', () => menu.close());
-menu.addEventListener('close', () => menuToggle.setAttribute('aria-expanded', 'false'));
-menu.addEventListener('click', e => {
-  const r = menu.getBoundingClientRect();
-  if (e.target.closest('a') || (e.target === menu && e.clientX > r.right)) menu.close();
-});
-
-// ===== Category shortcuts =====
-document.querySelectorAll('[data-category]').forEach(el =>
-  el.addEventListener('click', () => { $('category').value = el.dataset.category; }));
-
-// ===== Upload (preview only) =====
-const area = $('uploadArea'), fileInput = $('fileInput'), form = $('uploadForm'), message = $('uploadMessage');
-const describeFiles = () => {
-  const n = fileInput.files.length;
-  area.querySelector('p').textContent = n ? `${n} file(s) selected` : 'Choose files or drag them here';
-};
-fileInput.addEventListener('change', describeFiles);
-area.addEventListener('dragover', e => { e.preventDefault(); area.classList.add('dragover'); });
-area.addEventListener('dragleave', () => area.classList.remove('dragover'));
-area.addEventListener('drop', e => {
-  e.preventDefault();
-  area.classList.remove('dragover');
-  if (e.dataTransfer.files.length) { fileInput.files = e.dataTransfer.files; describeFiles(); }
-});
-form.addEventListener('submit', e => {
-  e.preventDefault();
-  form.reset();
-  describeFiles();
-  message.textContent = '✓ The form is complete. Uploading is not live yet, so nothing was sent.';
-  message.hidden = false;
-});
-
-// ===== Chat demo =====
-const KEY = 'gizachew_chats_v3';
-const msg = (sender, text, time, extra = {}) => ({ sender, text, time, own: sender === 'You', ...extra });
-const defaults = () => ({
-  hub: { title: 'Hub Community', messages: [
-    msg('System', 'Welcome! This is a demo chat. Try the 📎 button.', '14:20'),
-    msg('You', 'Let’s test everything 🔥', '14:25')] },
-  support: { title: 'Support', messages: [msg('Support', 'Hello! How can we help with the Hub?', '09:15')] },
-  mind: { title: 'Mind Summit', messages: [msg('Player', 'New daily climb is live 🔥', '18:05')] },
-  gebeta: { title: 'Gebeta', messages: [msg('Tigist', 'Who wants a rematch?', '11:40')] }
-});
-let chats;
-try { chats = JSON.parse(store.get(KEY)); } catch {}
-chats = chats || defaults();
-
-let current = 'hub', reply = null;
-const area2 = $('messagesArea'), input = $('chatInput'), attachMenu = $('attachMenu'), picker = $('chatFileInput');
-let pickType = 'document';
-const now = () => new Date().toTimeString().slice(0, 5);
-
-// Builds elements with textContent only, so user text is never parsed as HTML.
-function el(tag, className, text) {
-  const node = document.createElement(tag);
-  if (className) node.className = className;
-  if (text !== undefined) node.textContent = text;
-  return node;
-}
-
-function render() {
-  area2.replaceChildren();
-  chats[current].messages.forEach(m => {
-    const row = el('div', m.own ? 'row own' : 'row'), bubble = el('div', 'bubble');
-    if (!m.own) bubble.append(el('div', 'sender', m.sender));
-    if (m.reply) bubble.append(el('div', 'quote', m.reply));
-    if (m.url) {
-      const media = el(m.type === 'video' ? 'video' : 'img');
-      media.src = m.url;
-      if (m.type === 'video') media.controls = true; else media.alt = m.text;
-      bubble.append(media);
-    }
-    if (m.type === 'sticker') bubble.append(el('div', 'sticker', m.text));
-    else if (m.type === 'poll') {
-      const poll = el('div', 'poll');
-      poll.append(el('strong', '', m.text));
-      m.options.forEach((option, i) => {
-        const b = el('button', '', option);
-        b.setAttribute('aria-pressed', m.vote === i);
-        b.addEventListener('click', () => { m.vote = i; save(); render(); });
-        poll.append(b);
-      });
-      bubble.append(poll);
-    } else bubble.append(el('div', '', m.text));
-    const meta = el('div', 'meta'), replyButton = el('button', '', 'Reply');
-    replyButton.addEventListener('click', () => {
-      reply = `${m.sender}: ${m.text}`.slice(0, 80);
-      $('replyText').textContent = reply;
-      $('replyBar').hidden = false;
-      input.focus();
-    });
-    meta.append(replyButton, el('span', '', m.time));
-    bubble.append(meta);
-    row.append(bubble);
-    area2.append(row);
-  });
-  area2.scrollTop = area2.scrollHeight;
-}
-
-// Photo and video previews only live for this visit, so the temporary link is not saved.
-function save() { store.set(KEY, JSON.stringify(chats, (k, v) => k === 'url' ? undefined : v)); }
-function clearReply() { reply = null; $('replyBar').hidden = true; }
-function add(text, extra = {}) {
-  chats[current].messages.push(msg('You', text, now(), reply ? { ...extra, reply } : extra));
-  clearReply();
-  save();
-  render();
-}
-
-function send() {
-  const text = input.value.trim();
-  if (!text) return;
-  add(text);
-  input.value = '';
-  input.style.height = 'auto';
-}
-$('sendBtn').addEventListener('click', send);
-input.addEventListener('keydown', e => {
-  if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(); }
-});
-input.addEventListener('input', () => {
-  input.style.height = 'auto';
-  input.style.height = Math.min(input.scrollHeight + 2, 120) + 'px';
-});
-$('cancelReply').addEventListener('click', clearReply);
-
-document.querySelectorAll('.chat-conv').forEach(button => button.addEventListener('click', () => {
-  current = button.dataset.chat;
-  clearReply();
-  $('chatTitle').textContent = chats[current].title;
-  document.querySelectorAll('.chat-conv').forEach(b => b.classList.toggle('active', b === button));
-  render();
-}));
-$('clearChat').addEventListener('click', () => {
-  chats[current] = defaults()[current];
-  clearReply();
-  save();
-  render();
-});
-
-function toggleAttach(open) {
-  attachMenu.hidden = !open;
-  $('attachBtn').setAttribute('aria-expanded', open);
-}
-$('attachBtn').addEventListener('click', e => { e.stopPropagation(); toggleAttach(attachMenu.hidden); });
-document.addEventListener('click', e => { if (!attachMenu.contains(e.target)) toggleAttach(false); });
-document.addEventListener('keydown', e => { if (e.key === 'Escape') toggleAttach(false); });
-
-const samples = {
-  voice: ['🎤 Sample voice note (0:12)'],
-  location: ['📍 Addis Ababa, Ethiopia'],
-  contact: ['👤 Hub Support (sample contact)'],
-  poll: ['Which feature do you want next?', { type: 'poll', options: ['Multi-user chat', 'File storage', 'Payments', 'Mobile app'] }],
-  sticker: ['🎉', { type: 'sticker' }]
-};
-attachMenu.querySelectorAll('[data-attach]').forEach(button => button.addEventListener('click', () => {
-  const type = button.dataset.attach;
-  toggleAttach(false);
-  if (samples[type]) return add(...samples[type]);
-  pickType = type;
-  picker.accept = type === 'photo' ? 'image/*' : type === 'video' ? 'video/*' : '';
-  picker.click();
-}));
-picker.addEventListener('change', () => {
-  const file = picker.files[0];
-  if (!file) return;
-  const size = file.size < 1048576 ? `${Math.ceil(file.size / 1024)} KB` : `${(file.size / 1048576).toFixed(1)} MB`;
-  const icon = { photo: '🖼️', video: '🎬', document: '📄' }[pickType];
-  add(`${icon} ${file.name} (${size})`, pickType === 'document' ? {} : { type: pickType, url: URL.createObjectURL(file) });
-  picker.value = '';
-});
-
-render();
-</script>
+<footer><div class="wrap center"><p>© 2026 Gizachew</p></div></footer>
+<p id="toast" role="status"></p>
+<script src="/socket.io/socket.io.js"></script><script src="script.js"></script><script src="app.js"></script>
 </body>
 </html>

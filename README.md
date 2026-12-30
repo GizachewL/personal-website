@@ -1,6 +1,24 @@
-# Gizachew Hub — Universal Digital Platform
+# TradeNest
+Marketplace (books, digital files, goods, services, rentals, jobs, barter) with private chat.
 
-Premium personal website and living vision for a universal digital hub.
+## Deploy
+1. MongoDB Atlas: create a cluster and database user, allow network access for your Render service, copy the connection string.
+2. GitHub: create a repository and upload all files in this folder (never upload `.env`).
+3. Render: New > Blueprint > choose the repository, then fill in MONGODB_URI, OWNER_EMAIL, OWNER_PASSWORD.
+
+The owner account is created on first start. The owner grants or removes admin rights under Menu > Admin.
+
+## Run locally
+`npm install`, copy `.env.example` to `.env`, then `node --env-file=.env server.js`
+
+## Limits
+- Messages are encrypted in the database, not end to end: whoever holds MESSAGE_KEY can read them. Attachments are not encrypted.
+- Do not change MESSAGE_KEY later, or old messages become unreadable.
+- No online payment: buyers and sellers arrange it, then confirm the order.
+- Files are stored in MongoDB, max 5 MB each.
+- No email verification or password reset yet.
+
+GitHub Pages cannot run this app; use Render.
 
 ## Vision
 
@@ -17,49 +35,10 @@ A single beautiful platform that can host:
 
 This repository is the high-quality foundation and public showcase of that vision.
 
-## Live Site
-
-Enable GitHub Pages:
-
-1. Go to **Settings → Pages**
-2. Source: **Deploy from a branch**
-3. Branch: `main` / folder: `/ (root)`
-4. Save
-
-Your site will be available at:  
-`https://gizachewl.github.io/personal-website/`
-
-## Structure
-
-- `index.html` — Complete modern single-page experience
-- `styles.css` — Custom refinements
-- `script.js` — Theme toggle, menu, upload preview, chat demo
-
-## Current Features (Frontend Showcase)
-
-- Dark / light mode with system preference
-- Fully responsive design
-- Vision & categories sections
-- Real project showcase (Mind Summit, Gebeta, Landing Gear Tracker…)
-- Bookstore / Library concept
-- Online Market concept
-- Upload form preview (nothing is sent)
-- Green theme in plain CSS, with no external libraries or fonts
-- Grouped three-line menu with search
-- Chat demo that stays in the browser
-
-## Roadmap to Real Platform
-
-1. **Now** — This polished frontend + vision site
-2. **Next** — Backend (Supabase / Firebase / custom), object storage (Cloudflare R2 / S3), authentication
-3. **Then** — Real file uploads, type-based search & filtering, moderation
-4. **Later** — Marketplace payments, library/bookstore features, mobile apps, advanced discovery
-
 ## Projects by Gizachew
 
 - [Mind Summit](https://github.com/GizachewL/mind-summit) — Bilingual brain-challenge game
 - [Gebeta](https://github.com/GizachewL/gebeta) — Traditional Ethiopian strategy game
-- [Landing Gear Overhaul Tracker](https://github.com/GizachewL/landing-gear-overhaul-tracker) — Streamlit production tool
 
 ---
 
